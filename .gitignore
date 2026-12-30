@@ -1,0 +1,17 @@
+.vercel/
+.env*
+node_modules/
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.ogg
+*.apk
+*.jks
+*.keystore
+local.properties
+.venv/
+__pycache__/
+.gradle/
+runtime/
+build/

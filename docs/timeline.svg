@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 397" width="1160" height="397" role="img" aria-label="CallShield. In reviewed call A, an arrest threat at 23 seconds preceded a payment demand at 27 seconds.">
+<defs>
+<linearGradient id="bg" x2="1" y2=".55"><stop stop-color="#12131b"/><stop offset="1" stop-color="#301818"/></linearGradient>
+<linearGradient id="gl"><stop stop-color="#ffac45"/><stop offset="1" stop-color="#ff5444"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffa273" opacity=".08"/></pattern>
+</defs>
+<rect width="1160" height="397" rx="26" fill="url(#bg)"/>
+<rect width="1160" height="397" rx="26" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" fill="#fff9f3">
+<path d="M84 44L52 56V81Q52 107 84 122Q116 107 116 81V56Z M68 81l11 11 21-24" fill="none" stroke="#ff742e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="138" y="110" font-weight="bold" letter-spacing="-4" font-size="82">Call<tspan fill="url(#gl)">Shield</tspan></text>
+<g font-family="monospace" font-size="17" letter-spacing="2" fill="#ffbf91"><text x="1096" y="73" text-anchor="end">REVIEWED CALL   /   A</text><text x="1096" y="105" text-anchor="end">EN   +   TE   +   HI</text></g>
+<text x="52" y="179" font-size="33" font-weight="bold">The threat came four seconds before the demand.</text>
+<rect x="528" y="218" width="272" height="90" fill="#ff863b" opacity=".13"/>
+<path d="M52 263H1104" stroke="#917775" stroke-width="2"/>
+<path d="M528 263H800" stroke="url(#gl)" stroke-width="5"/>
+<g fill="#ffb057"><circle cx="528" cy="263" r="10"/><text x="528" y="240" text-anchor="middle" font-size="20">00:23</text></g>
+<g fill="#ff7867"><circle cx="800" cy="263" r="10"/><text x="800" y="240" text-anchor="middle" font-size="20">00:27</text></g>
+<g font-size="21" font-weight="bold" text-anchor="middle"><text x="528" y="299">Arrest threat</text><text x="800" y="299">Payment demand</text></g>
+<text x="52" y="357" font-size="18" fill="#e6c5b9">One annotated recording   /   Approximate phrase timings   /   Recorded-call analysis</text>
+</g></svg>
